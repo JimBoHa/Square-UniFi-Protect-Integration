@@ -35,7 +35,7 @@ fn test_harness_contains_only_rust_sources() {
 #[test]
 fn docker_image_is_a_pinned_native_rust_build() {
     let dockerfile = source("Dockerfile");
-    assert!(dockerfile.contains("FROM rust:1.88-bookworm AS builder"));
+    assert!(dockerfile.contains("FROM rust:1.89-bookworm AS builder"));
     assert!(dockerfile.contains("cargo build --locked --release"));
     assert!(dockerfile.contains("FROM debian:bookworm-slim AS runtime"));
     assert!(dockerfile.contains("/target/release/square-unifi-protect"));

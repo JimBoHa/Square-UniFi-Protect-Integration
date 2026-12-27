@@ -2,7 +2,7 @@
 name = "square-unifi-protect"
 version = "1.1.0"
 edition = "2024"
-rust-version = "1.88"
+rust-version = "1.89"
 description = "Link Square POS transactions to UniFi Protect camera footage"
 license = "MIT"
 
@@ -42,7 +42,7 @@ libc = "0.2"
 rand = "0.9"
 rcgen = "0.14.8"
 reqwest = { version = "0.13.4", default-features = false, features = ["cookies", "json", "query", "rustls"] }
-rusqlite = { version = "0.40.1", features = ["bundled"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
 scrypt = { version = "0.12", default-features = false }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
